@@ -1,0 +1,11 @@
+      {
+        "name": "персонаж",
+        "prompt": "персонаж",
+        "first_post": "⚠️ Не удалось подключиться к Ollama. Убедись, что она запущена.\nОшибка: Cannot connect to host localhost:11434 ssl:default [Удаленный компьютер отклонил это сетевое подключение]",
+        "created_at": 1768128398.1487193
+      }
+    ],
+    "current_character_index": 5,
+    "settings": {}
+  }
+}
