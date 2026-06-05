@@ -1,3 +1,3 @@
-1. Установите python (python.org)
-2. Установите библиотеки: pip install python-telegram-bot aiohttp
-3. Установите Ollama (Ollama.com) и модель:dolphin-ollama
+This bot is hosted from your PC.The bot is suitable for role-playing games and the like. For it to work, we need the OLLAM app.Well, I hope you can figure it out. I'm a little bad at writing instructions...
+ we write in the terminal: pip install python-telegram-bot aiohttp
+. download Ollama (Ollama.com)model:dolphin-ollama
